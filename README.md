@@ -8,9 +8,9 @@ An autonomous launcher by **Project-S** for starting **6DOF VR mode** in games f
 
 Choose a game, set its resolution and render scale, then play. The launcher prepares the required VR mod and dependencies for the game session and restores the previous game files after exit. The current development builds cover Sonic Adventure DX, Sonic Adventure 2, and Sonic Heroes. SteamVR and a compatible PC copy of each game are required.
 
-**A launcher download is not available yet.**  Project-S will publish tested EXE versions on the [Releases page](https://github.com/Smelt1993/Sonic-VR-Launcher/releases).
+**[Download Sonic VR Launcher for Windows](https://github.com/Smelt1993/Sonic-VR-Launcher/releases/latest/download/Sonic.VR.Launcher.exe)** · [GitHub Releases](https://github.com/Smelt1993/Sonic-VR-Launcher/releases)
 
-GitHub displays download counts for assets attached to releases. A future launcher build will check this repository for a newer launcher version. Anonymous launch and game selection counters require a separate telemetry endpoint and will be described before activation.
+The launcher checks for updates on startup. Usage telemetry is disabled.
 
 Support VR mod development by subscribing to [Project-S on Boosty](https://boosty.to/project-s).
 
