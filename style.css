@@ -35,6 +35,8 @@ h1{font-size:clamp(34px,6.6vw,78px);letter-spacing:-.045em;line-height:1.1;margi
 p{font-size:clamp(16px,2vw,21px);color:#dae0eb;margin:12px auto}
 aside{display:flex;gap:18px;text-align:left;align-items:center;margin:26px auto 42px;padding:16px 20px;border-left:3px solid var(--gold);background:#1b222d;color:#ced6e2}
 aside b{color:var(--gold);font-family:Consolas,monospace}
+aside a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+aside a:hover{color:#fff}
 .gallery{border:1px solid #485263;border-radius:12px;padding:2.2%}
 h2{margin:0 0 18px}
 #media{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -75,3 +77,4 @@ nav{left:29%;top:25px;font-size:clamp(11px,3vw,16px)}nav span{display:none}
 main{padding:28px 5%}aside{font-size:15px;display:grid;gap:4px;padding:12px;margin-bottom:24px}
 #media{grid-template-columns:1fr}.gallery{padding:12px}.links{margin-top:22px}
 }
+
