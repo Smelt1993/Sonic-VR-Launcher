@@ -11,7 +11,12 @@ function select(i){
  const game=c.games[i];
  [...list.children].forEach((el,j)=>el.setAttribute('aria-pressed',j===i));
  $('aside b').textContent=game.id;
- $('aside span').textContent=game[lang];
+ const note=$('aside span'),label='SADX Steam Conversion',text=game[lang];
+ if(game.installer&&text.includes(label)){
+  const index=text.indexOf(label),link=document.createElement('a');
+  link.href=game.installer;link.target='_blank';link.rel='noopener noreferrer';link.textContent=label;
+  note.replaceChildren(document.createTextNode(text.slice(0,index)),link,document.createTextNode(text.slice(index+label.length)));
+ }else note.textContent=text;
  gallery(game.id);
 }
 function move(step){
@@ -85,4 +90,5 @@ function gallery(id){
  });
 }
 render();
+
 
