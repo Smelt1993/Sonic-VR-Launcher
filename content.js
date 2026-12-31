@@ -7,8 +7,8 @@ const content = {
   download: "https://github.com/Smelt1993/Sonic-VR-Launcher/releases/latest/download/Sonic.VR.Launcher.exe",
   games: [
     {name:"Sonic Adventure DX", id:"SA1VR", ru:"Для Steam-версии сначала выполните SADX Steam Conversion. В лаунчере выберите sonic.exe.", en:"For the Steam edition, run SADX Steam Conversion first. Select sonic.exe in the launcher."},
-    {name:"Sonic Adventure 2", id:"SA2VR", ru:"Сначала сохраните настройки через штатный Launcher.exe. Затем выберите sonic2app.exe.", en:"Save your settings in the original Launcher.exe first. Then select sonic2app.exe."},
-    {name:"Sonic Heroes", id:"SHVR", ru:"Выберите Tsonic_win.exe. Нажмите F10 для центровки. Отклоните правый стик вверх, чтобы сменить вид.", en:"Select Tsonic_win.exe. Press F10 to recenter. Push the right stick up to switch perspectives."}
+    {name:"Sonic Adventure 2", id:"SA2VR", ru:"Чтобы мод работал, Вы должны хотя бы раз запустить игру на мониторе.", en:"Save your settings in the original Launcher.exe first. Then select sonic2app.exe."},
+    {name:"Sonic Heroes", id:"SHVR", ru:"Чтобы мод работал, Вы должны хотя бы раз запустить игру на мониторе.", en:"Select Tsonic_win.exe. Press F10 to recenter. Push the right stick up to switch perspectives."}
   ],
   // src принимает путь к изображению, GIF, MP4, WebM или ссылку YouTube.
   clips: {
