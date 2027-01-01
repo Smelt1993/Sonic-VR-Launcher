@@ -2,7 +2,6 @@ const $=q=>document.querySelector(q), c=content, list=$('#games');
 let lang=location.hash==='#lang-en'?'en':location.hash==='#lang-ru'?'ru':navigator.language.startsWith('ru')?'ru':'en', selected=route();
 function route(){return Math.max(0,c.games.findIndex(g=>g.id===new URLSearchParams(location.search).get('game')))}
 window.onpopstate=()=>select(route(),false);
-$('h1').textContent=c.title;
 $('#logo img').src=c.logo;
 $('#logo').href=$('#support').href=c.boosty;
 $('#feedback').href=c.issues;
