@@ -11,20 +11,20 @@ const content = {
       name: "Sonic Adventure DX",
       id: "SA1VR",
       ru: "Для Steam-версии сначала выполните SADX Steam Conversion. В лаунчере выберите sonic.exe. РЕЖИМ ОТ 1 ЛИЦА ОБНОВЛЯЕТСЯ НЕСКОЛЬКО РАЗ В НЕДЕЛЮ ВМЕСТЕ С ЛАУНЧЕРОМ!",
-      en: "For the Steam version, run SADX Steam Conversion first. Then select sonic.exe in the launcher.",
+      en: "For the Steam version, run SADX Steam Conversion first. Then select sonic.exe in the launcher. FIRST-PERSON MODE IS UPDATED SEVERAL TIMES A WEEK ALONG WITH THE LAUNCHER!",
       installer: "https://sadocs.unreliable.network/wiki/SADX_Mod_Installer#Download"
     },
     {
       name: "Sonic Adventure 2",
       id: "SA2VR",
       ru: "Чтобы мод работал, Вы должны хотя бы раз запустить игру на мониторе. РЕЖИМ ОТ 1 ЛИЦА ОБНОВЛЯЕТСЯ НЕСКОЛЬКО РАЗ В НЕДЕЛЮ ВМЕСТЕ С ЛАУНЧЕРОМ!",
-      en: "For the mod to work, launch the game on your monitor at least once."
+      en: "For the mod to work, launch the game on your monitor at least once. FIRST-PERSON MODE IS UPDATED SEVERAL TIMES A WEEK ALONG WITH THE LAUNCHER!"
     },
     {
       name: "Sonic Heroes",
       id: "SHVR",
       ru: "Чтобы мод работал, Вы должны хотя бы раз запустить игру на мониторе.  РЕЖИМ ОТ 1 ЛИЦА ОБНОВЛЯЕТСЯ НЕСКОЛЬКО РАЗ В НЕДЕЛЮ ВМЕСТЕ С ЛАУНЧЕРОМ!",
-      en: "For the mod to work, launch the game on your monitor at least once."
+      en: "For the mod to work, launch the game on your monitor at least once. FIRST-PERSON MODE IS UPDATED SEVERAL TIMES A WEEK ALONG WITH THE LAUNCHER!"
     },
     {name:"Sonic Generations (2024)",id:"SXG24VR",
      ru:"В папке SONIC X SHADOW GENERATIONS выберите SONIC_GENERATIONS.exe. Установите 2K, 4K или 8K и масштаб рендера на глаз 100, 125 или 150 %. Начните с 2K и 100 %.",
@@ -118,9 +118,9 @@ const content = {
     scroll: "Scroll with the wheel or arrow keys",
     key: "Press F11 in game to toggle VR",
 
-    intro: "SVRL is a standalone launcher for playing Sonic the Hedgehog series games in VR. In 6DOF mode, you can look around, lean, and peek around obstacles by moving your head.",
+    intro: "SVRL is a standalone launcher for playing Sonic the Hedgehog series games in VR. In 6DOF mode, you can look around, lean, and peek around obstacles by moving your head. All mods have been tested on an RTX 4070.",
 
-    start: "Install Steam Link on your headset. Connect the headset and start SteamVR. Select an installed game, set the resolution and render scale, then click “Start game”. To switch to the first-person view, push the controller’s right stick forward.",
+    start: "Install Steam Link on your headset. Connect the headset to your PC. Launch the launcher and select an installed game. Set the resolution and render scale, then click “Start game”. To switch to the first-person view, push the controller’s right stick forward.",
 
     gallery: "Gameplay",
     zoom: "Enlarge",
