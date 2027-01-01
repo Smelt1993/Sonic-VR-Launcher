@@ -44,7 +44,13 @@ h2{margin:0 0 18px}
 .slidebar{display:flex;gap:14px;align-items:center;margin-top:12px}
 .slidebar button{background:#343b48;color:var(--gold);padding:8px 14px;border-radius:6px;font:bold 17px sans-serif}
 #auto{margin-left:auto}
-#count{text-align:center;color:#ffda67}
+aside span,aside span a{color:#ff7373;font-weight:600}
+main aside{margin-bottom:10px}
+#roadmap{text-align:left;margin-bottom:32px;background:#1b222d;border-left:3px solid var(--gold)}
+#roadmap summary{cursor:pointer;color:var(--gold);font-weight:bold;padding:12px 20px}
+#roadmap div{padding:0 20px 14px}
+#roadmap h3{margin:8px 0;font-size:17px}
+#roadmap ul{margin:0 0 12px;padding-left:22px}
 #media button{overflow:hidden;text-align:left;background:#1f2631;border-radius:7px;border:1px solid #394251}
 #media button:hover{border-color:var(--gold)}
 #media img,#media video{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}

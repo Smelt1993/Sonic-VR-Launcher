@@ -24,6 +24,19 @@ function select(i,push=true){
   link.href=game.installer;link.target='_blank';link.rel='noopener noreferrer';link.textContent=label;
   note.replaceChildren(document.createTextNode(text.slice(0,index)),link,document.createTextNode(text.slice(index+label.length)));
  }else note.textContent=text;
+ const panel=$('#roadmap'),body=$('#roadmap div');
+ if(panel.dataset.game!==game.id)panel.open=false;
+ panel.dataset.game=game.id;
+ body.replaceChildren();
+ for(const key of ['done','next']){
+  const title=document.createElement('h3'),ul=document.createElement('ul');
+  title.textContent=key==='done'?(lang==='ru'?'Реализовано':'Implemented'):(lang==='ru'?'В планах':'Planned');
+  const items=roadmaps[game.id][lang][key];
+  for(const item of items.length?items:[lang==='ru'?'Пока нет записей':'No entries yet']){
+   const li=document.createElement('li');li.textContent=item;ul.append(li);
+  }
+  body.append(title,ul);
+ }
  gallery(game.id);controls();
 }
 function move(step){
@@ -74,12 +87,8 @@ function player(clip,full){
 const modal=$('dialog');
 $('#close').onclick=()=>modal.close();
 modal.onclose=()=>$('dialog div').replaceChildren();
-let downloads=null;
-function showDownloads(){
- if(downloads!==null)$('#count').textContent=(lang==='ru'?'Скачивания с GitHub, включая обновления — ':'GitHub downloads including updates — ')+downloads.toLocaleString(lang);
-}
 function render(){
- showDownloads();
+
  document.documentElement.lang=lang;
  document.querySelectorAll('[data-t]').forEach(el=>el.textContent=c[lang][el.dataset.t]);
  $('#logo').title=c[lang].support;
@@ -127,19 +136,3 @@ setInterval(()=>{
  if(!paused&&!modal.open&&!document.hidden&&!rail.matches(':hover,:focus-within'))slide(1);
 },6000);
 render();
-(async()=>{
- let total=0;
- for(let page=1;;page++){
-  const r=await fetch('https://api.github.com/repos/Smelt1993/Sonic-VR-Launcher/releases?per_page=100&page='+page);
-  if(!r.ok)return;
-  const releases=await r.json();
-  for(const release of releases)for(const asset of release.assets)
-   if(/\.exe$/i.test(asset.name))total+=asset.download_count;
-  if(releases.length<100)break;
- }
- downloads=total;showDownloads();
- $('#count').hidden=false;
-})().catch(()=>{});
-
-
-
