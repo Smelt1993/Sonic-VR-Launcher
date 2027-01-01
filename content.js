@@ -10,20 +10,23 @@ const content = {
     {
       name: "Sonic Adventure DX",
       id: "SA1VR",
-      ru: "Для Steam-версии сначала выполните SADX Steam Conversion. В лаунчере выберите sonic.exe.",
+      ru: "Для Steam-версии сначала выполните SADX Steam Conversion. В лаунчере выберите sonic.exe.
+        РЕЖИМ ОТ 1 ЛИЦА ОБНОВЛЯЕТСЯ НЕСКОЛЬКО РАЗ В НЕДЕЛЮ ВМЕСТЕ С ЛАУНЧЕРОМ!",
       en: "For the Steam version, run SADX Steam Conversion first. Then select sonic.exe in the launcher.",
       installer: "https://sadocs.unreliable.network/wiki/SADX_Mod_Installer#Download"
     },
     {
       name: "Sonic Adventure 2",
       id: "SA2VR",
-      ru: "Чтобы мод работал, Вы должны хотя бы раз запустить игру на мониторе.",
+      ru: "Чтобы мод работал, Вы должны хотя бы раз запустить игру на мониторе.
+        РЕЖИМ ОТ 1 ЛИЦА ОБНОВЛЯЕТСЯ НЕСКОЛЬКО РАЗ В НЕДЕЛЮ ВМЕСТЕ С ЛАУНЧЕРОМ!",
       en: "For the mod to work, launch the game on your monitor at least once."
     },
     {
       name: "Sonic Heroes",
       id: "SHVR",
-      ru: "Чтобы мод работал, Вы должны хотя бы раз запустить игру на мониторе.",
+      ru: "Чтобы мод работал, Вы должны хотя бы раз запустить игру на мониторе.
+        РЕЖИМ ОТ 1 ЛИЦА ОБНОВЛЯЕТСЯ НЕСКОЛЬКО РАЗ В НЕДЕЛЮ ВМЕСТЕ С ЛАУНЧЕРОМ!",
       en: "For the mod to work, launch the game on your monitor at least once."
     }
   ],
@@ -85,7 +88,7 @@ const content = {
     scroll: "Прокрутите список колёсиком или стрелками",
     key: "F11 в игре включает и выключает VR",
 
-    intro: "SVRL это Автономный лаунчер для запуска игр серии Sonic the Hedgehog в VR. В режиме 6DOF можно оглядываться, наклоняться и выглядывать из-за препятствий движением головы.",
+    intro: "SVRL это автономный лаунчер для запуска игр серии Sonic the Hedgehog в VR. В режиме 6DOF можно оглядываться, наклоняться и выглядывать из-за препятствий движением головы.",
 
     start: "Установите на шлем Steam Link. Подключите шлем и запустите SteamVR. Выберите установленную игру, настройте разрешение и масштаб рендера, затем нажмите «Запустить игру». Чтобы переключить вид от 1 лица, нажмите ВПЕРЁД правым стиком контроллера",
 
