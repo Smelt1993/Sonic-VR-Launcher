@@ -15,16 +15,16 @@ const content = {
    SA1VR: [
     {src:"media/sa1-beach.jpg",ru:"На пляже",en:"On the beach"},
     {src:"media/sa1-coast.png",ru:"Побережье",en:"The coast"}
-   ],
+      ],
    SA2VR: [
     {src:"media/Bridge-Run.gif",ru:"Бег по мосту",en:"Bridge run"},
     {src:"media/Space-Rail.gif",ru:"Космическая трасса",en:"Space rail"},
-     { 
-     youtubeId: "NF3YHRIFoNg", // ID видео с YouTube
-    ru: "Трейлер", 
-    en: "Trailer" 
-     }
-       ],
+    { 
+      youtubeId: "NF3YHRIFoNg",
+      ru: "Трейлер", 
+      en: "Trailer" 
+    }
+   ],
    SHVR: [
     {src:"media/shvr-sonic.png",ru:"Вид от первого лица",en:"First-person view"},
     {src:"media/shvr-team.png",ru:"Команда на трассе",en:"Team on the course"}
