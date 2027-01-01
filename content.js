@@ -19,10 +19,16 @@ const content = {
    SA2VR: [
     {src:"media/Bridge-Run.gif",ru:"Бег по мосту",en:"Bridge run"},
     {src:"media/Space-Rail.gif",ru:"Космическая трасса",en:"Space rail"}
-   ],
+     { 
+     youtubeId: "NF3YHRIFoNg", // ID видео с YouTube
+    ru: "Трейлер", 
+    en: "Trailer" 
+     }
+       ],
    SHVR: [
     {src:"media/shvr-sonic.png",ru:"Вид от первого лица",en:"First-person view"},
     {src:"media/shvr-team.png",ru:"Команда на трассе",en:"Team on the course"}
+    {src:"media/SH_Tails_Knuck.jpg",ru:"Соник смотрит на друзей",en:"Sonic looks at his friends"}
    ]
   },
   ru: {
