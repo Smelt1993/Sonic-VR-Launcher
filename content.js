@@ -10,23 +10,20 @@ const content = {
     {
       name: "Sonic Adventure DX",
       id: "SA1VR",
-      ru: "Для Steam-версии сначала выполните SADX Steam Conversion. В лаунчере выберите sonic.exe.
-        РЕЖИМ ОТ 1 ЛИЦА ОБНОВЛЯЕТСЯ НЕСКОЛЬКО РАЗ В НЕДЕЛЮ ВМЕСТЕ С ЛАУНЧЕРОМ!",
+      ru: "Для Steam-версии сначала выполните SADX Steam Conversion. В лаунчере выберите sonic.exe. РЕЖИМ ОТ 1 ЛИЦА ОБНОВЛЯЕТСЯ НЕСКОЛЬКО РАЗ В НЕДЕЛЮ ВМЕСТЕ С ЛАУНЧЕРОМ!",
       en: "For the Steam version, run SADX Steam Conversion first. Then select sonic.exe in the launcher.",
       installer: "https://sadocs.unreliable.network/wiki/SADX_Mod_Installer#Download"
     },
     {
       name: "Sonic Adventure 2",
       id: "SA2VR",
-      ru: "Чтобы мод работал, Вы должны хотя бы раз запустить игру на мониторе.
-        РЕЖИМ ОТ 1 ЛИЦА ОБНОВЛЯЕТСЯ НЕСКОЛЬКО РАЗ В НЕДЕЛЮ ВМЕСТЕ С ЛАУНЧЕРОМ!",
+      ru: "Чтобы мод работал, Вы должны хотя бы раз запустить игру на мониторе. РЕЖИМ ОТ 1 ЛИЦА ОБНОВЛЯЕТСЯ НЕСКОЛЬКО РАЗ В НЕДЕЛЮ ВМЕСТЕ С ЛАУНЧЕРОМ!",
       en: "For the mod to work, launch the game on your monitor at least once."
     },
     {
       name: "Sonic Heroes",
       id: "SHVR",
-      ru: "Чтобы мод работал, Вы должны хотя бы раз запустить игру на мониторе.
-        РЕЖИМ ОТ 1 ЛИЦА ОБНОВЛЯЕТСЯ НЕСКОЛЬКО РАЗ В НЕДЕЛЮ ВМЕСТЕ С ЛАУНЧЕРОМ!",
+      ru: "Чтобы мод работал, Вы должны хотя бы раз запустить игру на мониторе.  РЕЖИМ ОТ 1 ЛИЦА ОБНОВЛЯЕТСЯ НЕСКОЛЬКО РАЗ В НЕДЕЛЮ ВМЕСТЕ С ЛАУНЧЕРОМ!",
       en: "For the mod to work, launch the game on your monitor at least once."
     }
   ],
