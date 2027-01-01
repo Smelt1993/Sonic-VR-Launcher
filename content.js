@@ -45,6 +45,11 @@ const content = {
 
     SA2VR: [
       {
+  src: "https://www.youtube.com/watch?v=NF3YHRIFoNg",
+  ru: "Трейлер",
+  en: "Trailer"
+},
+      {
         src: "media/Bridge-Run.gif",
         ru: "Бег по мосту",
         en: "Bridge run"
@@ -54,11 +59,6 @@ const content = {
         ru: "Космическая трасса",
         en: "Space rail"
       },
-{
-  src: "https://www.youtube.com/watch?v=NF3YHRIFoNg",
-  ru: "Трейлер",
-  en: "Trailer"
-}
     ],
 
     SHVR: [
