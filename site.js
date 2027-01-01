@@ -1,13 +1,20 @@
 const $=q=>document.querySelector(q), c=content, list=$('#games');
-let lang=location.hash==='#lang-en'?'en':location.hash==='#lang-ru'?'ru':navigator.language.startsWith('ru')?'ru':'en', selected=0;
+let lang=location.hash==='#lang-en'?'en':location.hash==='#lang-ru'?'ru':navigator.language.startsWith('ru')?'ru':'en', selected=route();
+function route(){return Math.max(0,c.games.findIndex(g=>g.id===new URLSearchParams(location.search).get('game')))}
+window.onpopstate=()=>select(route(),false);
 $('h1').textContent=c.title;
 $('#logo img').src=c.logo;
 $('#logo').href=$('#support').href=c.boosty;
 $('#feedback').href=c.issues;
 $('#download').href=c.download;
 
-function select(i){
+function select(i,push=true){
+ if(push&&i!==selected)history.pushState(null,'','?game='+c.games[i].id+'#lang-'+lang);
  selected=i;
+ document.title=c.games[i].id+' · '+c.title;
+ const row=list.children[i];
+ if(row.offsetTop<list.scrollTop)list.scrollTop=row.offsetTop;
+ else if(row.offsetTop+row.offsetHeight>list.scrollTop+list.clientHeight)list.scrollTop=row.offsetTop+row.offsetHeight-list.clientHeight;
  const game=c.games[i];
  [...list.children].forEach((el,j)=>el.setAttribute('aria-pressed',j===i));
  $('aside b').textContent=game.id;
@@ -17,7 +24,7 @@ function select(i){
   link.href=game.installer;link.target='_blank';link.rel='noopener noreferrer';link.textContent=label;
   note.replaceChildren(document.createTextNode(text.slice(0,index)),link,document.createTextNode(text.slice(index+label.length)));
  }else note.textContent=text;
- gallery(game.id);
+ gallery(game.id);controls();
 }
 function move(step){
  const i=Math.max(0,Math.min(c.games.length-1,selected+step));
@@ -67,7 +74,12 @@ function player(clip,full){
 const modal=$('dialog');
 $('#close').onclick=()=>modal.close();
 modal.onclose=()=>$('dialog div').replaceChildren();
+let downloads=null;
+function showDownloads(){
+ if(downloads!==null)$('#count').textContent=(lang==='ru'?'Скачивания с GitHub, включая обновления — ':'GitHub downloads including updates — ')+downloads.toLocaleString(lang);
+}
 function render(){
+ showDownloads();
  document.documentElement.lang=lang;
  document.querySelectorAll('[data-t]').forEach(el=>el.textContent=c[lang][el.dataset.t]);
  $('#logo').title=c[lang].support;
@@ -75,11 +87,11 @@ function render(){
   const b=$('#'+id);b.setAttribute('aria-pressed',lang===id);
   b.onclick=()=>{lang=id;history.replaceState(null,'','#lang-'+lang);render()};
  }
- select(selected);
+ select(selected,false);controls();
 }
 function gallery(id){
  $('h2').textContent=id+' / '+c[lang].gallery;
- $('#media').replaceChildren();
+ rail.replaceChildren();rail.scrollLeft=0;
  c.clips[id].forEach((clip,i)=>{
   const b=document.createElement('button'), caption=document.createElement('span');
   caption.textContent='0'+(i+1)+'  /  '+clip[lang]+'  ↗';b.title=c[lang].zoom;
@@ -89,6 +101,45 @@ function gallery(id){
   $('#media').append(b);
  });
 }
+const rail=$('#media'),reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let paused=reduced.matches;
+const index=()=>Math.round(rail.scrollLeft/rail.clientWidth)||0;
+function controls(){
+ $('#position').textContent=(index()+1)+' / '+rail.children.length;
+ $('#auto').textContent=lang==='ru'?(paused?'Запустить':'Пауза'):(paused?'Play':'Pause');
+ $('#left').ariaLabel=lang==='ru'?'Назад':'Previous';
+ $('#right').ariaLabel=lang==='ru'?'Вперёд':'Next';
+}
+function slide(step){
+ const n=rail.children.length;
+ rail.scrollTo({left:((index()+step+n)%n)*rail.clientWidth,behavior:reduced.matches?'instant':'smooth'});
+}
+rail.onscroll=controls;
+$('#left').onclick=()=>slide(-1);
+$('#right').onclick=()=>slide(1);
+$('#auto').onclick=()=>{paused=!paused;controls()};
+rail.onkeydown=e=>{
+ if(['ArrowRight','ArrowLeft'].includes(e.key)){
+  e.preventDefault();rail.children[(index()+(e.key==='ArrowRight'?1:-1)+rail.children.length)%rail.children.length].focus();
+ }
+};
+setInterval(()=>{
+ if(!paused&&!modal.open&&!document.hidden&&!rail.matches(':hover,:focus-within'))slide(1);
+},6000);
 render();
+(async()=>{
+ let total=0;
+ for(let page=1;;page++){
+  const r=await fetch('https://api.github.com/repos/Smelt1993/Sonic-VR-Launcher/releases?per_page=100&page='+page);
+  if(!r.ok)return;
+  const releases=await r.json();
+  for(const release of releases)for(const asset of release.assets)
+   if(/\.exe$/i.test(asset.name))total+=asset.download_count;
+  if(releases.length<100)break;
+ }
+ downloads=total;showDownloads();
+ $('#count').hidden=false;
+})().catch(()=>{});
+
 
 

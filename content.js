@@ -25,11 +25,26 @@ const content = {
       id: "SHVR",
       ru: "Чтобы мод работал, Вы должны хотя бы раз запустить игру на мониторе.  РЕЖИМ ОТ 1 ЛИЦА ОБНОВЛЯЕТСЯ НЕСКОЛЬКО РАЗ В НЕДЕЛЮ ВМЕСТЕ С ЛАУНЧЕРОМ!",
       en: "For the mod to work, launch the game on your monitor at least once."
-    }
+    },
+    {name:"Sonic Generations (2024)",id:"SXG24VR",
+     ru:"В папке SONIC X SHADOW GENERATIONS выберите SONIC_GENERATIONS.exe. Установите 2K, 4K или 8K и масштаб рендера на глаз 100, 125 или 150 %. Начните с 2K и 100 %.",
+     en:"Select SONIC_GENERATIONS.exe in SONIC X SHADOW GENERATIONS. Choose 2K, 4K or 8K and a per-eye render scale of 100, 125 or 150%. Start with 2K at 100%."},
+    {name:"Shadow Generations",id:"SXSGVR",
+     ru:"В папке SONIC X SHADOW GENERATIONS выберите SONIC_X_SHADOW_GENERATIONS.exe. Подключите шлем и контроллеры до запуска игры.",
+     en:"Select SONIC_X_SHADOW_GENERATIONS.exe in SONIC X SHADOW GENERATIONS. Connect your headset and controllers before launching the game."}
   ],
 
   // src принимает путь к изображению, GIF, MP4, WebM или ссылку YouTube.
   clips: {
+    SXG24VR: [
+      {src:"media/gen0.jpg",ru:"Seaside Hill",en:"Seaside Hill"},
+      {src:"media/gen1.jpg",ru:"Rooftop Run",en:"Rooftop Run"},
+      {src:"media/gen2.jpg",ru:"Crisis City",en:"Crisis City"}
+    ],
+    SXSGVR: [
+      {src:"media/gen3.jpg",ru:"Снежная трасса",en:"Snowy course"},
+      {src:"media/gen4.jpg",ru:"На скорости",en:"At speed"}
+    ],
     SA1VR: [
       {
         src: "media/sa1-beach.jpg",
