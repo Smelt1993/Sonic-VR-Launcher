@@ -18,7 +18,7 @@ const content = {
    ],
    SA2VR: [
     {src:"media/Bridge-Run.gif",ru:"Бег по мосту",en:"Bridge run"},
-    {src:"media/Space-Rail.gif",ru:"Космическая трасса",en:"Space rail"}
+    {src:"media/Space-Rail.gif",ru:"Космическая трасса",en:"Space rail"},
      { 
      youtubeId: "NF3YHRIFoNg", // ID видео с YouTube
     ru: "Трейлер", 
