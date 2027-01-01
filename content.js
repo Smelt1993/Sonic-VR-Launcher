@@ -54,11 +54,11 @@ const content = {
         ru: "Космическая трасса",
         en: "Space rail"
       },
-      {
-        youtubeId: "NF3YHRIFoNg",
-        ru: "Трейлер",
-        en: "Trailer"
-      }
+{
+  src: "https://www.youtube.com/watch?v=NF3YHRIFoNg",
+  ru: "Трейлер",
+  en: "Trailer"
+}
     ],
 
     SHVR: [
