@@ -94,3 +94,5 @@ main{padding:28px 5%}aside{font-size:15px;display:grid;gap:4px;padding:12px;marg
 #media{grid-template-columns:1fr}.gallery{padding:12px}.links{margin-top:22px}
 }
 
+
+#media span{color:#141820}
