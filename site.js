@@ -109,6 +109,7 @@ function gallery(id){
   b.onclick=()=>{$('dialog div').replaceChildren(player(clip,true));modal.showModal()};
   $('#media').append(b);
  });
+ scheduleAutoplay();
 }
 const rail=$('#media'),reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let paused=reduced.matches;
@@ -132,7 +133,12 @@ rail.onkeydown=e=>{
   e.preventDefault();rail.children[(index()+(e.key==='ArrowRight'?1:-1)+rail.children.length)%rail.children.length].focus();
  }
 };
-setInterval(()=>{
- if(!paused&&!modal.open&&!document.hidden&&!rail.matches(':hover,:focus-within'))slide(1);
-},8000);
+let autoplayTimer;
+function scheduleAutoplay(){
+ clearTimeout(autoplayTimer);
+ autoplayTimer=setTimeout(()=>{
+  if(!paused&&!modal.open&&!document.hidden&&!rail.matches(':hover,:focus-within'))slide(1);
+  scheduleAutoplay();
+ },8000);
+}
 render();
