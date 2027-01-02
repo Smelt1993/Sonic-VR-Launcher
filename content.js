@@ -46,6 +46,7 @@ const content = {
       {src:"media/SXSGVR_LOGO.png",ru:"Логотип Shadow Generations",en:"Shadow Generations logo"},
 
       {src:"media/SXSGVR_Game1.jpg",ru:"Shadow от третьего лица",en:"Shadow third-person view"},
+      {src:"https://youtu.be/MPHVZ89VVms",ru:"Shadow Generations — видео",en:"Shadow Generations — video"},
       {src:"media/SXSGVR_Game2.jpg",ru:"Shadow от первого лица",en:"Shadow first-person view"}
     ],
     SA1VR: [
