@@ -104,6 +104,7 @@ function gallery(id){
   const b=document.createElement('button'), caption=document.createElement('span');
   caption.textContent='0'+(i+1)+'  /  '+clip[lang]+'  ↗';b.title=c[lang].zoom;
   b.append(player(clip,false),caption);
+  if(/_LOGO\\.(png|jpe?g|webp)$/i.test(clip.src) && b.firstChild) b.firstChild.classList.add('logo');
   if(youtube(clip.src)||b.firstChild.tagName==='VIDEO')b.className='play';
   b.onclick=()=>{$('dialog div').replaceChildren(player(clip,true));modal.showModal()};
   $('#media').append(b);
