@@ -100,6 +100,11 @@ const content = {
       },
 
       {
+        src: "https://youtu.be/JsEYd5o73Nc",
+        ru: "Sonic Heroes — видео",
+        en: "Sonic Heroes — video"
+      },
+      {
         src: "media/shvr-sonic.png",
         ru: "Вид от первого лица",
         en: "First-person view"
