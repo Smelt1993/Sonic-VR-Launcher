@@ -134,5 +134,5 @@ rail.onkeydown=e=>{
 };
 setInterval(()=>{
  if(!paused&&!modal.open&&!document.hidden&&!rail.matches(':hover,:focus-within'))slide(1);
-},6000);
+},8000);
 render();
