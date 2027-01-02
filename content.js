@@ -57,14 +57,14 @@ const content = {
       },
 
       {
-        src: "media/sa1-beach.jpg",
-        ru: "На пляже",
-        en: "On the beach"
+        src: "media/SA1VR_GAME1.jpg",
+        ru: "Игра Sonic Adventure DX",
+        en: "Sonic Adventure DX gameplay"
       },
       {
-        src: "media/sa1-coast.png",
-        ru: "Побережье",
-        en: "The coast"
+        src: "media/SA1VR_GAME2.jpg",
+        ru: "Игра Sonic Adventure DX",
+        en: "Sonic Adventure DX gameplay"
       }
     ],
 
