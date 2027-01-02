@@ -39,14 +39,14 @@ const content = {
     SXG24VR: [
       {src:"media/SXG24VR_LOGO.png",ru:"Логотип Sonic Generations",en:"Sonic Generations logo"},
 
-      {src:"media/SXG24VR_GAME1.jpg",ru:"Sonic Generations — игра 1",en:"Sonic Generations — gameplay 1"},
-      {src:"media/SXG24VR_GAME2.jpg",ru:"Sonic Generations — игра 2",en:"Sonic Generations — gameplay 2"},
+      {src:"media/SXG24VR_GAME1.jpg",ru:"Sonic от третьего лица",en:"Sonic third-person view"},
+      {src:"media/SXG24VR_GAME2.jpg",ru:"Sonic от первого лица",en:"Sonic first-person view"},
     ],
     SXSGVR: [
       {src:"media/SXSGVR_LOGO.png",ru:"Логотип Shadow Generations",en:"Shadow Generations logo"},
 
-      {src:"media/SXSGVR_Game1.jpg",ru:"Shadow Generations — игра 1",en:"Shadow Generations — gameplay 1"},
-      {src:"media/SXSGVR_Game2.jpg",ru:"Shadow Generations — игра 2",en:"Shadow Generations — gameplay 2"}
+      {src:"media/SXSGVR_Game1.jpg",ru:"Shadow от третьего лица",en:"Shadow third-person view"},
+      {src:"media/SXSGVR_Game2.jpg",ru:"Shadow от первого лица",en:"Shadow first-person view"}
     ],
     SA1VR: [
       {
