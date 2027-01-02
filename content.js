@@ -58,13 +58,13 @@ const content = {
 
       {
         src: "media/SA1VR_GAME1.jpg",
-        ru: "Игра Sonic Adventure DX",
-        en: "Sonic Adventure DX gameplay"
+        ru: "Sonic вид от третьего лица",
+        en: "Sonic third-person view"
       },
       {
         src: "media/SA1VR_GAME2.jpg",
-        ru: "Игра Sonic Adventure DX",
-        en: "Sonic Adventure DX gameplay"
+        ru: "Sonic вид от первого лица",
+        en: "Sonic first-person view"
       }
     ],
 
