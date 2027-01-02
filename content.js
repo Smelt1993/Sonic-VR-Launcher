@@ -37,15 +37,25 @@ const content = {
   // src принимает путь к изображению, GIF, MP4, WebM или ссылку YouTube.
   clips: {
     SXG24VR: [
+      {src:"media/SXG24VR_LOGO.png",ru:"Логотип Sonic Generations",en:"Sonic Generations logo"},
+
       {src:"media/gen0.jpg",ru:"Seaside Hill",en:"Seaside Hill"},
       {src:"media/gen1.jpg",ru:"Rooftop Run",en:"Rooftop Run"},
       {src:"media/gen2.jpg",ru:"Crisis City",en:"Crisis City"}
     ],
     SXSGVR: [
+      {src:"media/SXSGVR_LOGO.png",ru:"Логотип Shadow Generations",en:"Shadow Generations logo"},
+
       {src:"media/gen3.jpg",ru:"Снежная трасса",en:"Snowy course"},
       {src:"media/gen4.jpg",ru:"На скорости",en:"At speed"}
     ],
     SA1VR: [
+      {
+        src: "media/SA1VR_LOGO.png",
+        ru: "Логотип Sonic Adventure DX",
+        en: "Sonic Adventure DX logo"
+      },
+
       {
         src: "media/sa1-beach.jpg",
         ru: "На пляже",
@@ -59,6 +69,12 @@ const content = {
     ],
 
     SA2VR: [
+      {
+        src: "media/SA2VR_LOGO.png",
+        ru: "Логотип Sonic Adventure 2",
+        en: "Sonic Adventure 2 logo"
+      },
+
       {
   src: "https://www.youtube.com/watch?v=NF3YHRIFoNg",
   ru: "Трейлер",
@@ -77,6 +93,12 @@ const content = {
     ],
 
     SHVR: [
+      {
+        src: "media/SHVR_LOGO.png",
+        ru: "Логотип Sonic Heroes",
+        en: "Sonic Heroes logo"
+      },
+
       {
         src: "media/shvr-sonic.png",
         ru: "Вид от первого лица",
